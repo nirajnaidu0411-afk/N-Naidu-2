@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Horizontal Moving Jack — Niraj Naidu | Design Portfolio</title>
+<meta name="description" content="A compact housing carrying three parallel hydraulic cylinders on a common bracket — one primary ram plus two secondary rams. This arrangement is chara">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a href="../index.html#top" class="nav-mark"><span class="dot"></span>NIRAJ NAIDU</a>
+    <input type="checkbox" id="navToggle" class="nav-check">
+    <div class="nav-links">
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#education">Education</a>
+      <a href="../index.html#portfolio" class="active">Portfolio</a>
+      <a href="../index.html#printing">3D Printing</a>
+      <a href="../index.html#contact">Contact</a>
+    </div>
+    <label for="navToggle" class="nav-toggle" aria-label="Toggle menu"></label>
+    <a href="mailto:nirajnaidu0411@gmail.com" class="nav-cta">Get in touch</a>
+  </div>
+</nav>
+
+<section class="proj-hero">
+  <div class="wrap">
+    <div class="proj-hero-top">
+      <a href="../index.html#portfolio" class="back-link">&larr; Back to portfolio</a>
+      <span class="proj-index">Project 03 / 07</span>
+    </div>
+    <span class="proj-cat">Hydraulic Positioning</span>
+    <h1>Horizontal Moving Jack</h1>
+    <p class="proj-hero-lede">A compact housing carrying three parallel hydraulic cylinders on a common bracket — one primary ram plus two secondary rams. This arrangement is characteristic of jacking/skidding units used to translate heavy machinery, structural sections, or vessels horizontally in short, controlled, synchronized strokes.</p>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="wrap">
+    <div class="detail-figure">
+      <img src="../assets/img/projects/03-horizontal-moving-jack.jpeg" alt="Horizontal Moving Jack — isometric CAD render">
+    </div>
+
+    <div class="detail-grid">
+      <div>
+        <span class="eyebrow">Key design features</span>
+        <ul class="feature-list">
+          <li>Three hydraulic cylinders sharing one bolted housing</li>
+          <li>Twin lifting-ear brackets for crane handling of the whole unit</li>
+          <li>Compact footprint suited to confined installation locations</li>
+          <li>Synchronized ram strokes for controlled incremental travel</li>
+        </ul>
+      </div>
+      <div class="stat-col">
+        <span class="eyebrow">Reference specification</span>
+        <div class="card"><div class="num">3 rams</div><div class="lbl">Cylinder configuration</div></div>
+        <div class="card"><div class="num">Multi-ton</div><div class="lbl">Skid/jack class</div></div>
+        <div class="card"><div class="num">Sync.</div><div class="lbl">Actuation strategy</div></div>
+        <p class="ref-note">General reference context for multi-cylinder hydraulic skidding/jacking units used in heavy-equipment relocation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="proj-pager">
+    <a href="02-fork-mounted-floor-jack.html" class="pager-link prev">
+      <span class="pager-dir">&larr; Previous</span>
+      <span class="pager-title">Fork-Mounted Floor Jack</span>
+    </a>
+    <a href="04-pipe-bending-machine.html" class="pager-link next">
+      <span class="pager-dir">Next &rarr;</span>
+      <span class="pager-title">Pipe Bending Machine</span>
+    </a>
+  </div>
+</div>
+
+<footer class="footer weave" style="margin-top:0;">
+  <div class="wrap">
+    <div class="footer-grid">
+      <h2>Let's engineer<br>something precise.</h2>
+      <div class="footer-links">
+        <a href="mailto:nirajnaidu0411@gmail.com">Email</a>
+        <a href="tel:+4915757055980">Phone</a>
+        <a href="https://www.linkedin.com/in/niraj11/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="../assets/Niraj_Naidu_CV.pdf" target="_blank" rel="noopener">CV</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Niraj Naidu — Mechanical Product Designer, Essen, Germany</span>
+      <span>FOM Hochschule für Oekonomie &amp; Management</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const navCheck = document.getElementById('navToggle');
+  document.querySelectorAll('.nav-links a').forEach(l => l.addEventListener('click', () => { if(navCheck) navCheck.checked = false; }));
+</script>
+
+</body>
+</html>
